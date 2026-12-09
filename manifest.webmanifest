@@ -3,6 +3,7 @@
   "short_name": "pg_quiz",
   "description": "PostgreSQL 14 文書に基づく OSS-DB Silver / Gold 対策の選択式クイズ（単一選択・複数選択）",
   "lang": "ja",
+  "id": "/pg_quiz/",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
